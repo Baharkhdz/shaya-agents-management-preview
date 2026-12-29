@@ -1,0 +1,166 @@
+{
+  "sourceCommit": "318e2c2e9137e8fd89f7a55d86f843aa6ba7e599",
+  "sampleDataOnly": true,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 847,
+      "sha256": "bfedd76bd37d000da30ba33d43b12e98175e16923b86afdc0b130cad10fafb27"
+    },
+    {
+      "path": "logo.svg",
+      "bytes": 103010,
+      "sha256": "1b52bdc707576ea131849b2548b02e89b3c69132417fecacd4d6d72220196412"
+    },
+    {
+      "path": "assets/coverage-DMJ_BdQc.js",
+      "bytes": 47688,
+      "sha256": "77eb4a18528005558a8da19df958aea373cfbe1e1d541c2a9f670e318e777e98"
+    },
+    {
+      "path": "assets/dashboard-CI7mXRav.js",
+      "bytes": 13363,
+      "sha256": "cd831ebb8de45629d60f859b7672f6e261463c33a7d540b7173978fc9eca631f"
+    },
+    {
+      "path": "assets/form-1MSQQIub.js",
+      "bytes": 7838,
+      "sha256": "fa6225adae3f34036879ee4eee60b374a5fd69ba41679fec3c5bedac17a0c562"
+    },
+    {
+      "path": "assets/index-BOPQqQi-.css",
+      "bytes": 52347,
+      "sha256": "7e0a43d1ec4925a97979bbf5c6f9e3219dc24a045ded5e261e259afdab281247"
+    },
+    {
+      "path": "assets/index-D0yzjzK_.js",
+      "bytes": 368801,
+      "sha256": "f951afe6c86131fabe701f6b39de3269f6faa908737f5ae29fd6d1550ca9a52c"
+    },
+    {
+      "path": "assets/login-DMnLrKZb.js",
+      "bytes": 1314,
+      "sha256": "e502fa8ec18e3958efe4ef7c22f2b5f0fc88fda70eb69ae1f0f233345726c1a0"
+    },
+    {
+      "path": "assets/record-detail-zU-aHA6H.js",
+      "bytes": 37007,
+      "sha256": "8a271a349ff9d0819b788fa006ee4f45f829fdfe017d4e2e15438afb172505ca"
+    },
+    {
+      "path": "assets/rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590,
+      "sha256": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89"
+    },
+    {
+      "path": "assets/settings-B0RhQ5P_.js",
+      "bytes": 4854,
+      "sha256": "754be4937759122ede53c92d17a61fb71a19a2b9ae305ef8929185fe86d49c93"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-400-normal-C4W5XURk.woff",
+      "bytes": 27304,
+      "sha256": "e46907c6be3f55854c0b154b9502b5bf0d686063d1154bc2dcc27a9322ebf73e"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-400-normal-DMZFCm7K.woff2",
+      "bytes": 21088,
+      "sha256": "e31830d3a52e0259b176326385d82bc469581a9898046300de46e5c00f6b7064"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-500-normal-C_lbnnKa.woff2",
+      "bytes": 21792,
+      "sha256": "d3bc3b18900b56552fe1e02f899a22a4fc34203f6fb65218d482afaa6deb46a0"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-500-normal-Dqq3-xo3.woff",
+      "bytes": 28012,
+      "sha256": "19683c8f3edd6e70ccb2a42d4fc7e63a04a061bd607f70065319ef0b12b8553a"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-600-normal-CPKvAnd1.woff2",
+      "bytes": 21792,
+      "sha256": "98a9ca6ced63728b3b407877eda9896ccc9d88e3fc19a469e4e590cc40499605"
+    },
+    {
+      "path": "assets/vazirmatn-arabic-600-normal-CWYTfCgi.woff",
+      "bytes": 27888,
+      "sha256": "deb40bb396720d9f2824532699a385b4ebce69ab88621e7e31703e1e0fc50e5c"
+    },
+    {
+      "path": "assets/vazirmatn-latin-400-normal-BT_DHTc7.woff2",
+      "bytes": 16068,
+      "sha256": "a650d62e37f036d53367b383e7c723c2efd426baf74ee8ccb95b634974955f49"
+    },
+    {
+      "path": "assets/vazirmatn-latin-400-normal-GKyMcI03.woff",
+      "bytes": 20776,
+      "sha256": "50e819601b41fd8e798327d917144d13d9aa5c39d0b0b79e5fab60b52da5c0fa"
+    },
+    {
+      "path": "assets/vazirmatn-latin-500-normal-6zZzgpg4.woff2",
+      "bytes": 16356,
+      "sha256": "2068010db5eca825c06ed04c20eb6f675f4903aa12a74815040b19934c93c1cf"
+    },
+    {
+      "path": "assets/vazirmatn-latin-500-normal-Bg_BALlD.woff",
+      "bytes": 20904,
+      "sha256": "b916385690e17476939902d711c806b6b9d779f99a8255f669ee9463352b84d5"
+    },
+    {
+      "path": "assets/vazirmatn-latin-600-normal-BxJiDPKT.woff",
+      "bytes": 20908,
+      "sha256": "f00f9af564081d26c72e5780bcf97e8eb1acf760b5c32454027406d806e5ad55"
+    },
+    {
+      "path": "assets/vazirmatn-latin-600-normal-D-zF-Oec.woff2",
+      "bytes": 16328,
+      "sha256": "502567cbd09bcf7037b66e84ab84eb792d6cd95f3f351dfcade4c63ef678c300"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-400-normal-BdGhO0lm.woff2",
+      "bytes": 10240,
+      "sha256": "0508a23846a715788740fbe389d96a85697bd853dc3c0f0b44111b5b480a41d1"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-400-normal-DPxMaNjI.woff",
+      "bytes": 14004,
+      "sha256": "3bf5328f441a3624fd781250a50c6558b30a0c1630374d43a5fcc73842cadba6"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-500-normal-4XgegWYb.woff",
+      "bytes": 14060,
+      "sha256": "c0abcca486189d7b1904cc09eae6b4df7ce801f941a68915ac898040995d1db5"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-500-normal-CgxvvVrG.woff2",
+      "bytes": 10384,
+      "sha256": "a32e113e49368ab95ab5ceec83dd159fb2ca3f552663299bef301d1e1a085323"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-600-normal-CyxCUfFz.woff2",
+      "bytes": 10424,
+      "sha256": "d0b9448345c9e92dae00a334cf87c98ffdb0dd11de93998a2be70ed4d38b5a93"
+    },
+    {
+      "path": "assets/vazirmatn-latin-ext-600-normal-Di8rk35l.woff",
+      "bytes": 14068,
+      "sha256": "76957e8e423efb9bf794afb6d33cd888537de57691d0f8a011710aa7a0759664"
+    },
+    {
+      "path": "assets/vendor-react-1o5M9n0k.js",
+      "bytes": 218235,
+      "sha256": "302eb3558a853039aa07cbf71cbf9ee86c97fef18ac8aff3eada1ba6f0785840"
+    },
+    {
+      "path": "assets/workforce-planner-DD7PnYwC.js",
+      "bytes": 17557,
+      "sha256": "edc5d61ed042b0cc1a07ef6c611ea82044537f0c847c4d2337037bdd04770879"
+    },
+    {
+      "path": "assets/workspace-cxknTCRB.js",
+      "bytes": 23958,
+      "sha256": "47935197a1b9faf9d1f02a41350f499078988d66c84641455f05eb8de40a0167"
+    }
+  ]
+}
